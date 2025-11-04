@@ -18,7 +18,7 @@ def even_number(number):
     return [num for num in number if num % 2 == 0]+
 #11. So‘z palindrom ekanligini tekshiruvchi funksiya yozing.
 def is_palindrome(word):
-    return word == word[::-1]
+    return word == word[:-1]
 #12. Sonni berilgan darajaga oshiruvchi funksiya yozing.
 def power(base, exponent):
     return base ** exponent
@@ -50,12 +50,5 @@ def sum_of_digits(n):
 def list_intersection(list1, list2):
     return list(set(list1) & set(list2))
 #23. Son tub ekanligini tekshiruvchi funksiya yozing.
-def is_prime(n):
-    if n <= 1:
-        return False
-    for i in range(2, int(n**0.5) + 1):
-        if n % i == 0:
-            return False
-    return True
 #24. Ro‘yxatni tartiblab, undagi unikal qiymatlarni qaytaruvchi funksiya yozing.
 #25. Foydalanuvchidan ism va baholar ro‘yxatini olib, o‘rtacha bahosini hisoblab qaytaruvchi funksiya yozing.0
